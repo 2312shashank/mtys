@@ -1,0 +1,99 @@
+:root {
+  --accent: linear-gradient(90deg, #ff6fd8 0%, #3813c2 100%);
+  --bg-light: #fafafa;
+  --bg-dark: #18181b;
+  --text-light: #111;
+  --text-dark: #fafafa;
+  --radius: 18px;
+  --shadow: 0 2px 16px rgba(60, 60, 100, 0.08);
+  --font-main: 'Inter', 'DM Sans', 'Nunito', Arial, sans-serif;
+}
+html, body {
+  font-family: var(--font-main);
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+nav {
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: #fff;
+  margin-bottom: 2rem;
+  gap: 1.2rem;
+}
+body.dark nav {
+  background: #22223b;
+}
+nav button, nav .nav-btn {
+  font-weight: 600;
+  background: none;
+  border: none;
+  color: inherit;
+  padding: 0.6em 1em;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+nav button:hover, nav .nav-btn:hover {
+  background: var(--bg-light);
+}
+body.dark nav button:hover, body.dark nav .nav-btn:hover {
+  background: #2a2e3a;
+}
+.buy-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.65em 1.5em;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.18s;
+}
+.buy-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  transition: box-shadow 0.14s;
+}
+.card:hover {
+  box-shadow: 0 4px 18px rgba(60,60,100,0.13);
+}
+body.dark .card {
+  background: #22223b;
+}
+input, select {
+  padding: 0.6em 1em;
+  border-radius: var(--radius);
+  border: 1px solid #e2e2e2;
+  margin-right: 0.6em;
+  font-size: 1rem;
+  background: #fff;
+}
+body.dark input, body.dark select {
+  background: #2a2e3a;
+  color: #fff;
+  border: 1px solid #444;
+}
+::-webkit-scrollbar {
+  width: 0.3em;
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e2e2;
+  border-radius: 8px;
+}
